@@ -1,0 +1,21 @@
+# rclone config — CONTAINS OAUTH TOKENS, never commit this
+rclone.conf
+*.rclone.conf
+
+# Python — only relevant if someone runs the scripts from inside this repo
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# misc
+*.log
+.env
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# editor
+.vscode/
